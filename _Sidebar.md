@@ -1,6 +1,6 @@
 # [Home (en-US)](https://github.com/JasperEdits/Flora/wiki)
 * [Adding the bot](https://github.com/JasperEdits/Flora/wiki/Adding-the-bot)
-* Set it up
+* [Set it up](https://github.com/JasperEdits/Flora/wiki/Set-it-up)
 	* Channel
 	* Language
 ###### A section is missing its link? That means we still need to add it.
