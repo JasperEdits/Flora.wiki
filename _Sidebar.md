@@ -2,7 +2,7 @@
 * [Adding the bot](https://github.com/JasperEdits/Flora/wiki/Adding-the-bot)
 * [Set it up](https://github.com/JasperEdits/Flora/wiki/Set-it-up)
 	* [Message objective channel](https://github.com/JasperEdits/Flora/wiki/Message-objective-channel)
-	* Language
+	* [Language](https://github.com/JasperEdits/Flora/wiki/Language)
 ###### A section is missing its link? That means we still need to add it.
 # Inicio (es-ES)
 * Añadir el bot
