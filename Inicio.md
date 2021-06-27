@@ -1,0 +1,3 @@
+Aquí encontrarás explicaciones y recomendaciones sobre cómo utilizar Flora correctamente. Si también eres nuevo en Discord, te recomendamos que leas la [Guía oficial de Discord (es-ES)](https://support.discord.com/hc/es/articles/360045138571-Gu%C3%ADa-para-Principiantes-en-Discord).
+
+¿No puedes encontrar la página de la wiki correcta? No te preocupes, también podemos echarte una mano directamente en [nuestro servidor de Discord](https://discord.gg/PkcFvftMBu).
