@@ -5,7 +5,7 @@
 	* [Language](https://github.com/JasperEdits/Flora/wiki/Language)
 ###### A section is missing its link? That means we still need to add it.
 # [Inicio (es-ES)](https://github.com/JasperEdits/Flora/wiki/Inicio)
-* Añadir el bot
+* [Añadir el bot](https://github.com/JasperEdits/Flora/wiki/A%C3%B1adir-el-bot)
 * Configurarlo
 	* Canal de objetivo de mensajes
 	* Idioma
